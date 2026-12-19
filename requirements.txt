@@ -1,0 +1,15 @@
+streamlit
+python-dotenv
+pydantic
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain-groq
+langchain-huggingface
+chromadb
+sentence-transformers
+pypdf
+rank-bm25
+fpdf2

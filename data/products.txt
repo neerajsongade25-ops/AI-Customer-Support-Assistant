@@ -1,0 +1,23 @@
+Product: AeroPulse Smartwatch X2
+Category: Wearables
+Price: $249
+Battery Life: Up to 10 days on standard use, 3 days with Always-On Display.
+Water Resistance: 5 ATM (safe for swimming up to 50 meters, not for scuba diving).
+Compatibility: Works with iOS 16+ and Android 12+ via the AeroFit app.
+Key Features: Heart rate monitor, SpO2 blood oxygen sensor, built-in GPS, and NFC contactless payments.
+In the Box: Smartwatch X2, magnetic USB-C charging puck, and two silicone straps (S/M and M/L).
+
+Product: SoundCore Pro Wireless Earbuds
+Category: Audio
+Price: $129
+Battery Life: 8 hours per charge, 32 hours total with the charging case. 10-minute fast charge gives 2 hours of playback.
+Water Resistance: IPX5 (sweat and light rain resistant, do not submerge in water).
+Key Features: Active Noise Cancellation (ANC), Transparency Mode, Bluetooth 5.4 multipoint connection (connects to 2 devices at once).
+In the Box: Earbuds, wireless charging case, USB-C cable, and 4 sizes of silicone ear tips.
+
+Product: VoltBank 20K Portable Charger
+Category: Accessories
+Price: $59
+Capacity: 20,000 mAh (charges a typical smartphone 4 times).
+Output: 65W USB-C Power Delivery (fast-charges laptops, tablets, and phones) plus one 18W USB-A port.
+Airline Compliance: 74Wh capacity—approved for carry-on luggage on commercial flights.
